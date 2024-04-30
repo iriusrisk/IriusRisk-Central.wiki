@@ -1,6 +1,8 @@
 ## Integrations currently available
 
-### Stick Standards
+### Sticky Standards
 [Location In Repo](https://github.com/iriusrisk/IriusRisk-Central/)
+[Help home]()
 Language: Python3
+
 Tags: Standards; Rules; APIv2
