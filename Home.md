@@ -1,1 +1,2 @@
-Welcome to the IriusRisk-Central wiki!
+## Sub-pages 
+* Integrations
