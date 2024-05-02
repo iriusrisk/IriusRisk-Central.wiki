@@ -18,13 +18,11 @@ All the resources found in the repository are created by industry experts and ex
 This wiki serves as a comprehensive guide to help you navigate and utilize the resources available in the IriusRisk Repository. Here, you'll find instructions, tutorials, FAQs, and troubleshooting guides to assist you in maximizing the benefits of the repository content.
 
 ## Navigation
-[Home](wiki): Return to the landing page of the wiki.
-[Integrations](integrations): Explore and learn how to use scripts for automation.
-[Libraries](libraries): Discover libraries containing extended risk patterns, rules and components.
-[Templates](templates): Access templates for use in real-world situations.
-[Shapes](shapes): For those using native DrawIO diagramming, this collection of shapes eases importing architectures into IriusRisk for threat modeling.
-Contributing: Learn how to contribute to the repository and collaborate with the community.
-Get Started
+* [Integrations](integrations): Explore and learn how to use scripts for automation.
+* [Libraries](libraries): Discover libraries containing extended risk patterns, rules and components.
+* [Templates](templates): Access templates for use in real-world situations.
+* [Shapes](shapes): For those using native DrawIO diagramming, this collection of shapes eases importing architectures into IriusRisk for threat modeling.
+* [Contributing](contributing): Have something to contribute? Find out how!
 
 Ready to dive in? Start exploring the wealth of resources available in the IriusRisk Repository to optimize your risk management processes and elevate your projects to new heights. Whether you're a seasoned professional or a newcomer to IriusRisk, there's something here for everyone.
 
