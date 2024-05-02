@@ -18,7 +18,8 @@ All the resources found in the repository are created by industry experts and ex
 This wiki serves as a comprehensive guide to help you navigate and utilize the resources available in the IriusRisk Repository. Here, you'll find instructions, tutorials, FAQs, and troubleshooting guides to assist you in maximizing the benefits of the repository content.
 
 ## Navigation
-* [Integrations](Home:-Integrations): Explore and learn how to use scripts for automation.
+Look for the navigation sidebar on the right of the page. The pages listed there are:
+* [Integrations](https://github.com/iriusrisk/IriusRisk-Central/wiki/Home:-Integrations): Explore and learn how to use scripts for automation.
 * [Libraries](libraries): Discover libraries containing extended risk patterns, rules and components.
 * [Templates](templates): Access templates for use in real-world situations.
 * [Shapes](shapes): For those using native DrawIO diagramming, this collection of shapes eases importing architectures into IriusRisk for threat modeling.
