@@ -18,7 +18,7 @@ All the resources found in the repository are created by industry experts and ex
 This wiki serves as a comprehensive guide to help you navigate and utilize the resources available in the IriusRisk Repository. Here, you'll find instructions, tutorials, FAQs, and troubleshooting guides to assist you in maximizing the benefits of the repository content.
 
 ## Navigation
-[Home](home)Home: Return to the landing page of the wiki.
+[Home](wiki): Return to the landing page of the wiki.
 [Integrations](integrations): Explore and learn how to use scripts for automation.
 [Libraries](libraries): Discover libraries containing extended risk patterns, rules and components.
 [Templates](templates): Access templates for use in real-world situations.
