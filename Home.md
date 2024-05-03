@@ -1,4 +1,4 @@
-# Welcome to the IriusRisk Central Repository 
+# Welcome to the IriusRisk Central Repository, a compilation of useful additions to IriusRisk
 ## Introduction
 Welcome to the IriusRisk Repository Wiki, a valuable destination for scripts, libraries, and other artifacts designed to enhance your IriusRisk experience. This repository is a collaborative effort between IriusRisk engineers and the wider public community, aimed at providing valuable resources to optimize your risk management workflows.
 
