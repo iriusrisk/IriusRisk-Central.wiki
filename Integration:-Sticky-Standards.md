@@ -19,9 +19,9 @@ They all share dependencies and are similar in how they are called, though each 
 has its own parameters and actions. You can see the available options by calling help
 on the scripts:  
 
-    `python3 output_standards.py --help`  
-    `python3 delete_udts.py --help`  
-    `python3 enable_sticky_standards.py --help`
+    python3 output_standards.py --help
+    python3 delete_udts.py --help
+    python3 enable_sticky_standards.py --help
 
 ### Determine standards
 By default, all standards contained in a tenant will be included in the enablement. There can be 60 
