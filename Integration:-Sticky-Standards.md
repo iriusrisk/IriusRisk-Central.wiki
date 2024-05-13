@@ -109,3 +109,4 @@ rules necessary for the extant UDTs, created in the previous step.
 One sticky standards are enabled, project owners in the instance can activate those standards on
 a project-by-project basis. To do so, they simply need to choose the desired standards on the
 architecture questionnaire, under the "Sticky Standards" tab:
+![Screenshot 2024-05-13 at 11 50 39](https://github.com/iriusrisk/IriusRisk-Central/assets/126856838/2b99bcf3-6f43-4753-be43-2618e04f522f)
