@@ -7,7 +7,7 @@ The Sticky Standards project allows you to enable and manage applying standards 
     1. This can include all standards or the subset from step 1
     1. Enablement creates a project custom field (UDT) for each standard
     1. Finally, a library containing custom-created rules is uploaded to the instance
-1. In a project, which standards are to be sticky are selected in the architecture questionnaire
+1. Configure which standards are to be "sticky" by selecting them in a project's architecture questionnaire
 
 ### Running the scripts
 There are three scripts included in this project:
