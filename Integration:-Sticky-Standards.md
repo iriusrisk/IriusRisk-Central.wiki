@@ -33,9 +33,9 @@ You can see the available options for each script by invoking help on them:
 Two parameters are always necessary: the _key_ parameter and either the _subdomain_ or the
 _domain_ parameter. The former is the API key that grants you access to the IriusRisk instance
 on which you wish to enable sticky standards. The _subdomain_ parameter indicates the subdomain
-of a SaaS instance of IriusRisk. So for instance, if the instance's URL is `acmecorp.iriusrisk.com`,
-you could use `--subdomain acmecorp` to access it. Use the _domain_ parameter for non-SaaS instances,
-for instance `--domain acmecorp.example.com`.
+of a SaaS instance of IriusRisk. So for example, if your instance's URL is `acmecorp.iriusrisk.com`,
+you could use `--subdomain acmecorp` to specify it. Use the _domain_ parameter for non-SaaS instances,
+for example `--domain acmecorp.example.com`.
 
 It is also possible to store these parameters in configuration files in order to maintain the values
 between calls. View the help file to learn more about this.
