@@ -11,9 +11,9 @@ The Sticky Standards project allows you to enable and manage applying standards 
 
 ### Running the scripts
 There are three scripts included in this project:
-1. enable_sticky_standards.py -- primary script for enabling sticky standards
-1. output__standards.py -- script for making 
-1. delete_udts.py
+1. output__standards.py: outputs all the standards in a particular instance
+1. enable_sticky_standards.py: enables sticky standards in an instance
+1. delete_udts.py: deletes automatically-created UDTs
 
 They all share dependencies and are similar in how they are called, though each script
 has its own parameters and actions. The requirements to run them are found in the file
