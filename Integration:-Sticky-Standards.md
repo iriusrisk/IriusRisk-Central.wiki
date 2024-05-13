@@ -16,13 +16,21 @@ There are three scripts included in this project:
 1. delete_udts.py
 
 They all share dependencies and are similar in how they are called, though each script
-has its 
+has its own parameters and actions. You can see the available options by calling help
+on the scripts:  
+
+    `python3 output_standards.py --help`  
+    `python3 delete_udts.py --help`  
+    `python3 enable_sticky_standards.py --help`
 
 ### Determine standards
 By default, all standards contained in a tenant will be included in the enablement. There can be 60 
 or more standards in a tenant, potentially making sticky standard selection difficult. If you
 know that certain standard aren't used in your tenant, or simply want to make a subset of standards
 available to be marked as sticky, then perform the following steps:
+
+* Output the standards to a file
+`python3 output-standards.py`
 
 
 Enabling sticky standards is done on a per-tenant basis. 
