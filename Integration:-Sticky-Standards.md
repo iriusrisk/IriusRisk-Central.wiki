@@ -89,8 +89,17 @@ all standards to be marked as sticky, the following call would suffice:
     python3 enable_sticky_standards.py rules,fields --key $API_KEY --subdomain $SAAS_SUBDOMAIN 
 
 You can also do this in stages, first by outputing the standards, removing those to ignore, creating the
-UDTs, and finally creating the rules that perform the actual work (the example here relies on a project-
-local configuration file to store parameters between scripts):
+UDTs, and finally creating the rules that perform the actual work.
+
+
+### Putting it all together
+The example below relies on a project-local configuration file to store parameters between scripts.
+You can also create user-specific configuration files, or workstation-global configuration files. More
+details are available in the script help output.
+
+The following commands will create all the UDTs and rules necessary for activating sticky standards
+on an IriusRisk instance. The _subdomain_ value should be replaced with a valid SaaS subdomain and the
+_key_ with an API key for that instance.
 
     cat << EOF > iriusrisk.ini
     [DEFAULT]
@@ -102,8 +111,8 @@ local configuration file to store parameters between scripts):
     python3 enable_sticky_standards.py fields -i standards.csv # create the UDTs for the indicated standards
     python3 enable_sticky_standards.py rules                   # create the necessary rules and upload them
 
-Note that the final call to create the rules doesn't need the list of standards, since it will only create
-rules necessary for the extant UDTs, created in the previous step.
+Note that the final call that creates the rules doesn't need the list of standards, since it will only create
+rules necessary for extant UDTs, created in the previous step.
 
 ### Activate sticky standards
 One sticky standards are enabled, project owners in the instance can activate those standards on
