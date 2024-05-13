@@ -5,7 +5,7 @@ The Sticky Standards project allows you to enable and manage applying standards 
 1. Determine standards to include (optional)
 1. Run script(s) to enable sticky standards against a tenant
     1. This can include all standards or the subset determined in the first step
-    1. Custom fields (UDTs) are created for projects for each standard
+    1. Custom fields (UDTs) are created at the project level for each standard
     1. Finally, a library containing custom-created rules is uploaded to the instance
 1. Configure which standards are to be "sticky" by selecting them in a project's architecture questionnaire
 
