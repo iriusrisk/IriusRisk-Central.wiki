@@ -38,7 +38,7 @@ you could use `--subdomain acmecorp` to specify it. Use the _domain_ parameter f
 for example `--domain acmecorp.example.com`.
 
 It is also possible to store these parameters in configuration files in order to maintain the values
-between calls. View the help file to learn more about this.
+between calls. Read the help output of a script to learn more.
 
 ### Determine standards
 By default, all standards contained in a tenant will be included in the enablement. There can be 60 
