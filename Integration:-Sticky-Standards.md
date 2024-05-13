@@ -56,4 +56,56 @@ This outputs all the standards from the IriusRisk instance to the file _standard
 delimited) format. You then need to delete those rows (lines) containing standards that you _do not_
 want to include in the sticky standards.
 
-## WORK IN PROGRESS 
+### Enable standards infrastructure
+The next step is to create the UDTs and Rules necessary to enable sticky standards in your instance.
+This is achieved by calling the script _enable_sticky_standards.py_ against your instance. This will
+create an architecture questionnaire containing all the indicated standards, allowing project owners
+to choose which standards should apply.
+
+First, the script creates UDTs at the project level that enable the rules to function properly. The
+UDTs are not editable, but are visible if you wish to inspect the current settings. They act as a
+per-project configuration, indicating which standards should be applied whenever a change is made to
+the diagram. Ultimately, the values of the UDTs are altered by making changes to the appropriate
+questionnaire.
+
+The second thing done by the script is to generate rules required for the standards chosen. Each standard
+requires four rules. This means that, if all standards are included, more than 240 new rules will be
+created. This won't have an effect on performance, as the rules are created with JBoss Drools best-practices
+in mind.
+
+All the rules are then bundled in a library and uploaded to the instance. The library is named _sticky-standards-autogen_,
+and shouldn't be edited or added to manually. If this script is run again, it will replace that library,
+destroying any manually-added changes.
+
+The script requires the parameters indicated above, plus an action. The action is a key word or words
+on the command line following the name of the script. There are two actions:
+
+1. fields: create the UDTs for the desired sticky standards
+2. rules: create the rules for the UDTs and upload them in the library as indicated
+
+You can indicate both actions if you wish. For example, if you wish to create the infrastructure to allow
+all standards to be marked as sticky, the following call would suffice:
+
+    python3 enable_sticky_standards.py rules,fields --key $API_KEY --subdomain $SAAS_SUBDOMAIN 
+
+You can also do this in stages, first by outputing the standards, removing those to ignore, creating the
+UDTs, and finally creating the rules that perform the actual work (the example here relies on a project-
+local configuration file to store parameters between scripts):
+
+    cat << EOF > iriusrisk.ini
+    [DEFAULT]
+    key = a123-b4567-c890a-dbcd
+    subdomain = acmecorp 
+    EOF
+    python3 output_standards.py > standards.csv                # output all standards as CSV
+    vi standards.csv                                           # edit out the undesired standards
+    python3 enable_sticky_standards.py fields -i standards.csv # create the UDTs for the indicated standards
+    python3 enable_sticky_standards.py rules                   # create the necessary rules and upload them
+
+Note that the final call to create the rules doesn't need the list of standards, since it will only create
+rules necessary for the extant UDTs, created in the previous step.
+
+### Activate sticky standards
+One sticky standards are enabled, project owners in the instance can activate those standards on
+a project-by-project basis. To do so, they simply need to choose the desired standards on the
+architecture questionnaire, under the "Sticky Standards" tab:
