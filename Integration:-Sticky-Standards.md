@@ -16,12 +16,29 @@ There are three scripts included in this project:
 1. delete_udts.py
 
 They all share dependencies and are similar in how they are called, though each script
-has its own parameters and actions. You can see the available options by calling help
-on the scripts:  
+has its own parameters and actions. The requirements to run them are found in the file
+_requirements.txt_. Install the requirements as follows:
+
+    python3 -m venv .venv       # OPTIONAL: create a virtual Python environment
+    source ./.venv/bin/activate # OPTIONAL: activate the Python environment
+    python3 -m pip install -r requirements.txt
+
+
+You can see the available options for each script by invoking help on them:  
 
     python3 output_standards.py --help
     python3 delete_udts.py --help
     python3 enable_sticky_standards.py --help
+
+Two parameters are always necessary: the _key_ parameter and either the _subdomain_ or the
+_domain_ parameter. The former is the API key that grants you access to the IriusRisk instance
+on which you wish to enable sticky standards. The _subdomain_ parameter indicates the subdomain
+of a SaaS instance of IriusRisk. So for instance, if the instance's URL is `acmecorp.iriusrisk.com`,
+you could use `--subdomain acmecorp` to access it. Use the _domain_ parameter for non-SaaS instances,
+for instance `--domain acmecorp.example.com`.
+
+It is also possible to store these parameters in configuration files in order to maintain the values
+between calls. View the help file to learn more about this.
 
 ### Determine standards
 By default, all standards contained in a tenant will be included in the enablement. There can be 60 
@@ -29,8 +46,14 @@ or more standards in a tenant, potentially making sticky standard selection diff
 know that certain standard aren't used in your tenant, or simply want to make a subset of standards
 available to be marked as sticky, then perform the following steps:
 
-* Output the standards to a file
-`python3 output-standards.py`
+**Output the standards to a file**
 
+    API_KEY=a123-b456-c789-d0ab # replace with actual key
+    SAAS_SUBDOMAIN=acmecorp.    # replace with actual subdomain
+    python3 output-standards.py --key $API_KEY --subdomain $SAAS_SUBDOMAIN --output standards.csv
 
-Enabling sticky standards is done on a per-tenant basis. 
+This outputs all the standards from the IriusRisk instance to the file _standards.csv_ in CSV (tab
+delimited) format. You then need to delete those rows (lines) containing standards that you _do not_
+want to include in the sticky standards.
+
+## WORK IN PROGRESS 
