@@ -1,5 +1,5 @@
 ## Description
-The Sticky Standards project allows you to enable and manage applying standards in a "sticky" manner. This means that, once you select a standard to be sticky, it is applied whenever a new component is added to that project's diagram. 
+The [Sticky Standards](https://github.com/iriusrisk/IriusRisk-Central/tree/main/Integrations/StickyStandards) project allows you to enable and manage applying standards in a "sticky" manner. This means that, once you select a standard to be sticky, it is applied whenever a new component is added to that project's diagram. 
 
 ## Instructions
 1. Determine standards to include (optional)
