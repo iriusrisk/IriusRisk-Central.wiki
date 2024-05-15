@@ -103,7 +103,7 @@ _key_ with an API key for that instance.
 
     cat << EOF > iriusrisk.ini
     [DEFAULT]
-    key = a123-b4567-c890a-dbcd
+    key = a123-b456-c789-d0ab
     subdomain = acmecorp 
     EOF
     python3 output_standards.py > standards.csv                # output all standards as CSV
@@ -120,6 +120,6 @@ a project-by-project basis. To do so, they simply need to choose the desired sta
 architecture questionnaire, under the "Sticky Standards" tab:
 ![Screenshot 2024-05-13 at 11 50 39](https://github.com/iriusrisk/IriusRisk-Central/assets/126856838/2b99bcf3-6f43-4753-be43-2618e04f522f)
 
-Once activate, anytime a countermeasure belonging to a sticky standard will automatically be marked as
+Once activate, any countermeasure associated with a sticky standard will automatically be marked as
 "required" in the system. Note that this cannot be undone automatically, but deactivating a sticky
 standard means that future countermeasures won't automatically be marked required.
